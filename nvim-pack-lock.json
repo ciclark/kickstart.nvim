@@ -18,6 +18,10 @@
       "rev": "655133c3b4c3e5e05ec549b9f8cc2894ac6f51b3",
       "src": "https://github.com/akinsho/bufferline.nvim"
     },
+    "cmake-tools.nvim": {
+      "rev": "98cdc162572a7b77733030425d8d045d68f2a1fd",
+      "src": "https://github.com/civitasv/cmake-tools.nvim"
+    },
     "codediff.nvim": {
       "rev": "7608f3b436ce1f84a4888f75e53079caa981a2e9",
       "src": "https://github.com/esmuellert/codediff.nvim"

@@ -375,8 +375,13 @@ do
       { '<leader>s', group = '[S]earch', mode = { 'n', 'v' } },
       { '<leader>t', group = '[T]oggle' },
       { '<leader>h', group = 'Git [H]unk', mode = { 'n', 'v' } }, -- Enable gitsigns recommended keymaps first
-      { '<leader>b', group = '[B]uffer Ops', mode = { 'n', 'v' } },
-      { '<leader>g', group = '[G]it Ops', mode = { 'n', 'v' } },
+      { '<leader>g', group = '[G]itlink', mode = { 'n', 'v' } },
+      { '<leader>m', group = 'C[M]ake', mode = { 'n', 'v' } },
+      { '<leader>me', group = 'CMake [E]xecutor', mode = { 'n', 'v' } },
+      { '<leader>mq', group = 'CMake [Q]uick', mode = { 'n', 'v' } },
+      { '<leader>mr', group = 'CMake [R]unner', mode = { 'n', 'v' } },
+      { '<leader>ms', group = 'CMake [S]elect', mode = { 'n', 'v' } },
+      { '<leader>r', group = 'Buf[R]emove', mode = { 'n', 'v' } },
       { 'gr', group = 'LSP Actions', mode = { 'n' } },
     },
   }
@@ -447,8 +452,8 @@ do
   --  Check out: https://github.com/nvim-mini/mini.nvim
   require('mini.bufremove').setup()
   local bufremove = require 'mini.bufremove'
-  vim.keymap.set('n', '<leader>bd', bufremove.delete, { desc = 'Buffer [d]elete' } )
-  vim.keymap.set('n', '<leader>bD', function() bufremove.delete(nil, true) end, { desc = 'Buffer Force [D]elete' } )
+  vim.keymap.set('n', '<leader>rd', bufremove.delete, { desc = 'Buffer [d]elete' } )
+  vim.keymap.set('n', '<leader>rD', function() bufremove.delete(nil, true) end, { desc = 'Buffer Force [D]elete' } )
 end
 
 -- ============================================================
