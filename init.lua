@@ -240,7 +240,7 @@ do
   -- vim.keymap.set("n", "<C-S-j>", "<C-w>J", { desc = "Move window to the lower" })
   -- vim.keymap.set("n", "<C-S-k>", "<C-w>K", { desc = "Move window to the upper" })
 
-  vim.keymap.set("i", "jk", "<Esc>", { silent = true } )
+  vim.keymap.set("i", "jk", "<Esc>", { silent = true })
 
   -- [[ Basic Autocommands ]]
   --  See `:help lua-guide-autocommands`
@@ -458,8 +458,8 @@ do
   --  Check out: https://github.com/nvim-mini/mini.nvim
   require('mini.bufremove').setup()
   local bufremove = require 'mini.bufremove'
-  vim.keymap.set('n', '<leader>rd', bufremove.delete, { desc = 'Buffer [d]elete' } )
-  vim.keymap.set('n', '<leader>rD', function() bufremove.delete(nil, true) end, { desc = 'Buffer Force [D]elete' } )
+  vim.keymap.set('n', '<leader>rd', bufremove.delete, { desc = 'Buffer [d]elete' })
+  vim.keymap.set('n', '<leader>rD', function() bufremove.delete(nil, true) end, { desc = 'Buffer Force [D]elete' })
 end
 
 -- ============================================================
@@ -519,6 +519,7 @@ do
   }
 
   -- Enable Telescope extensions if they are installed
+  pcall(require('telescope').load_extension, 'fidget')
   pcall(require('telescope').load_extension, 'fzf')
   pcall(require('telescope').load_extension, 'ui-select')
 
@@ -534,6 +535,7 @@ do
   vim.keymap.set('n', '<leader>sr', builtin.resume, { desc = '[S]earch [R]esume' })
   vim.keymap.set('n', '<leader>s.', builtin.oldfiles, { desc = '[S]earch Recent Files ("." for repeat)' })
   vim.keymap.set('n', '<leader>sc', builtin.commands, { desc = '[S]earch [C]ommands' })
+  vim.keymap.set('n', '<leader>sy', function() require("telescope").extensions.fidget.fidget() end, { desc = '[S]earch Notification Histor[y]' })
   vim.keymap.set('n', '<leader><leader>', builtin.buffers, { desc = '[ ] Find existing buffers' })
 
   -- Add Telescope-based LSP pickers when an LSP attaches to a buffer.
